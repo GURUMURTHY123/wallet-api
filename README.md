@@ -143,5 +143,5 @@ about money correctness, and a half-built auth scheme would look like security w
 
 ## How it was built
 
-Built with an AI coding assistant (Claude Code), then checked by running everything above, including breaking the code
+Built with the help of an AI model, then checked by running everything above, including breaking the code
 on purpose. *(Edit this section to describe your own involvement before you submit.)*
