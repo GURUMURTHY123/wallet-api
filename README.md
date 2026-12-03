@@ -144,4 +144,4 @@ about money correctness, and a half-built auth scheme would look like security w
 ## How it was built
 
 Built with the help of an AI model, then checked by running everything above, including breaking the code
-on purpose. *(Edit this section to describe your own involvement before you submit.)*
+on purpose.
