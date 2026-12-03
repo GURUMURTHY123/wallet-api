@@ -1,0 +1,19 @@
+{
+  "name": "wallet-api",
+  "version": "1.0.0",
+  "description": "A small wallet API: accounts hold paise, money moves between them, and it never appears or disappears.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node src/server.ts",
+    "test": "node --test \"test/**/*.test.ts\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}
